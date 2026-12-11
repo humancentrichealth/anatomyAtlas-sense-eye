@@ -1,0 +1,9 @@
+{
+  "job": "SENSE-EYE",
+  "assetId": "urn:qualia:anatomy:medical-atlas:sensory:adult-reference:adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2:r3",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Registered adult bilateral eye and lacrimal engineering reference with separate ocular fluid spaces, duct routes, physical optic chiasm and hemiretinal tract witnesses.",
+  "openScope": "Procedural canonical adult geometry with separate registration seams and static teaching fiber routes. No subject-specific anatomy, deformable nerve response, tear flow, full inferior meatus, or clinical qualification. The right sac section uses a registered tissue crop with peripheral tessellation boundaries. Its scored aperture is 2.521 mm from the nearest crop boundary and 9.801 mm from the nearest nonmanifold or degenerate element. Whole-mesh and bilateral fluid/outlet evidence are from the intact corrected primary and independently registered fields.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave73\\sense-bilateral-visual-chiasm-r3"
+}

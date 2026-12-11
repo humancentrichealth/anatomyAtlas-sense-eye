@@ -1,0 +1,1229 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "job": "SENSE-EYE",
+  "assetId": "urn:qualia:anatomy:medical-atlas:sensory:adult-reference:adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2:r3",
+  "producer": "w73-p8-sense-bilateral-eye-ear-pathways",
+  "scope": "Registered adult bilateral eye and lacrimal engineering reference with separate ocular fluid spaces, duct routes, physical optic chiasm and hemiretinal tract witnesses.",
+  "openScope": "Procedural canonical adult geometry with separate registration seams and static teaching fiber routes. No subject-specific anatomy, deformable nerve response, tear flow, full inferior meatus, or clinical qualification. The right sac section uses a registered tissue crop with peripheral tessellation boundaries. Its scored aperture is 2.521 mm from the nearest crop boundary and 9.801 mm from the nearest nonmanifold or degenerate element. Whole-mesh and bilateral fluid/outlet evidence are from the intact corrected primary and independently registered fields.",
+  "canonicalSlug": "adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2",
+  "candidateRun": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse",
+  "package": {
+    "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2.hmc",
+    "sha256": "5a19d95ed2bd8d44173ba7d61be7e84ac52bfd6b188138a22fc3e733f4b4cae3",
+    "bytes": 40130596
+  },
+  "strict": {
+    "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/strict/adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2.hmc",
+    "sha256": "5a19d95ed2bd8d44173ba7d61be7e84ac52bfd6b188138a22fc3e733f4b4cae3",
+    "bytes": 40130596
+  },
+  "reopenMatch": true,
+  "primary": {
+    "meshTriangles": 48912,
+    "meshVertices": 24478,
+    "coordinateWeldedVertices": 24478,
+    "coordinateWeldedEdges": 73368,
+    "coordinateWeldedEulerCharacteristic": 22,
+    "hasHolo": true,
+    "hasSdfb": true,
+    "hasCbld": true,
+    "hasSkl2": true,
+    "hasAref": false,
+    "boundaryEdges": 0,
+    "nonmanifoldEdges": 0,
+    "unbalancedEdges": 0,
+    "degenerateFaces": 0,
+    "shells": [
+      {
+        "triangles": 19200,
+        "signedSixVolumeQuantized": 38802044598769
+      },
+      {
+        "triangles": 19200,
+        "signedSixVolumeQuantized": 38801661940300
+      },
+      {
+        "triangles": 1248,
+        "signedSixVolumeQuantized": -20804108299973
+      },
+      {
+        "triangles": 1248,
+        "signedSixVolumeQuantized": -20804095946955
+      },
+      {
+        "triangles": 672,
+        "signedSixVolumeQuantized": 2099394235378
+      },
+      {
+        "triangles": 2304,
+        "signedSixVolumeQuantized": -1977738655632
+      },
+      {
+        "triangles": 2304,
+        "signedSixVolumeQuantized": -1977738119184
+      },
+      {
+        "triangles": 792,
+        "signedSixVolumeQuantized": 1309683000527
+      },
+      {
+        "triangles": 792,
+        "signedSixVolumeQuantized": 1309676980163
+      },
+      {
+        "triangles": 576,
+        "signedSixVolumeQuantized": 1053383129574
+      },
+      {
+        "triangles": 576,
+        "signedSixVolumeQuantized": 1053383120358
+      }
+    ]
+  },
+  "cutaways": {
+    "axial-bilateral-globes-optic-chiasm-right-aqueous-oblique": {
+      "pass": true,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/seal-right-aqueous/export/right-aqueous-section-source.10d",
+        "sha256": "1c6bec40f5abde734b023f85468f08ca7d9d8c77277c3054e6398e1c68480cc5",
+        "bytes": 409408
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/native-cut-selected-ac3249683b53/export/sections/axial-bilateral-globes-optic-chiasm-right-aqueous-oblique.json",
+        "sha256": "b686087aa23bb5ae6e501f53924ecc389726e8662507021a40cbccef252a0416",
+        "bytes": 1413
+      },
+      "physicalLumenContours": [
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.0000588766986367492,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              -0.03525115,
+              -0.00535224
+            ],
+            [
+              -0.02653806,
+              0.00305665
+            ]
+          ],
+          "vertices": 152
+        }
+      ],
+      "planeABCD": [
+        -0.12769053279684864,
+        0.13751288147352933,
+        0.9822348676680664,
+        -0.012835093424677722
+      ],
+      "exactAnatomicalControl": "axial-bilateral-globes-optic-chiasm",
+      "side": "right",
+      "normalAngleToExactDegrees": 82.0960471343429,
+      "wallTriangles": 2892,
+      "lumenTriangles": 1114,
+      "pickIris": {
+        "0": "urn:qualia:anatomy:medical-atlas:sensory:adult-reference:adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2:r3#registered-corneoscleral-neural-and-lacrimal-wall",
+        "1": "urn:qualia:anatomy:medical-atlas:sensory:adult-reference:adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2:r3#registered-corneoscleral-neural-and-lacrimal-wall",
+        "2": "urn:qualia:anatomy:medical-atlas:sensory:adult-reference:adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2:r3#bilateral-anterior-posterior-aqueous-chamber-lumen"
+      },
+      "cavityScope": "aqueous",
+      "registeredRepairedWallComparison": null
+    },
+    "axial-bilateral-globes-optic-chiasm-left-aqueous-oblique": {
+      "pass": true,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/seal-left-aqueous/export/left-aqueous-section-source.10d",
+        "sha256": "6878596a588c756f8dc334ee0d65d1f6b3e83d6a53129cf135e9acd6ec5bb067",
+        "bytes": 409408
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/native-cut-selected-ac3249683b53/export/sections/axial-bilateral-globes-optic-chiasm-left-aqueous-oblique.json",
+        "sha256": "08650bf08b5b5962eb0ec26cdc87152e538faf57f0eae22dbbf06729cbd29b07",
+        "bytes": 1412
+      },
+      "physicalLumenContours": [
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.000058880530810014296,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              0.02653438,
+              -0.00535224
+            ],
+            [
+              0.03525115,
+              0.00305665
+            ]
+          ],
+          "vertices": 152
+        }
+      ],
+      "planeABCD": [
+        0.12769053279684864,
+        0.13751288147352933,
+        0.9822348676680664,
+        -0.012835093424677722
+      ],
+      "exactAnatomicalControl": "axial-bilateral-globes-optic-chiasm",
+      "side": "left",
+      "normalAngleToExactDegrees": 82.0960471343429,
+      "wallTriangles": 3294,
+      "lumenTriangles": 1276,
+      "pickIris": {
+        "0": "urn:qualia:anatomy:medical-atlas:sensory:adult-reference:adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2:r3#registered-corneoscleral-neural-and-lacrimal-wall",
+        "1": "urn:qualia:anatomy:medical-atlas:sensory:adult-reference:adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2:r3#registered-corneoscleral-neural-and-lacrimal-wall",
+        "2": "urn:qualia:anatomy:medical-atlas:sensory:adult-reference:adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2:r3#bilateral-anterior-posterior-aqueous-chamber-lumen"
+      },
+      "cavityScope": "aqueous",
+      "registeredRepairedWallComparison": null
+    },
+    "coronal-retrobulbar-optic-nerves-right-vitreous-offset": {
+      "pass": true,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/seal-right-vitreous/export/right-vitreous-section-source.10d",
+        "sha256": "1ffbbc3ce7674232455f54156df9a71243670e24f2f92c373444a4e17a880e01",
+        "bytes": 351808
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/native-cut-selected-ac3249683b53/export/sections/coronal-retrobulbar-optic-nerves-right-vitreous-offset.json",
+        "sha256": "1308834f5b5ae8e052a50a025242852e09ea8446b8f4dccb96268473fb04ed7c",
+        "bytes": 1329
+      },
+      "physicalLumenContours": [
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.00029840909739985003,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              -0.04182092,
+              -0.00969962
+            ],
+            [
+              -0.02217907,
+              0.00969961
+            ]
+          ],
+          "vertices": 96
+        }
+      ],
+      "planeABCD": [
+        0,
+        0,
+        1,
+        0.003
+      ],
+      "exactAnatomicalControl": "coronal-retrobulbar-optic-nerves",
+      "side": "right",
+      "normalAngleToExactDegrees": 0,
+      "wallTriangles": 1770,
+      "lumenTriangles": 3760,
+      "pickIris": {
+        "0": "urn:qualia:anatomy:medical-atlas:sensory:adult-reference:adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2:r3#registered-corneoscleral-neural-and-lacrimal-wall",
+        "1": "urn:qualia:anatomy:medical-atlas:sensory:adult-reference:adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2:r3#registered-corneoscleral-neural-and-lacrimal-wall",
+        "2": "urn:qualia:anatomy:medical-atlas:sensory:adult-reference:adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2:r3#bilateral-vitreous-chamber-lumen"
+      },
+      "cavityScope": "vitreous",
+      "registeredRepairedWallComparison": null
+    },
+    "coronal-retrobulbar-optic-nerves-left-vitreous-offset": {
+      "pass": true,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/seal-left-vitreous/export/left-vitreous-section-source.10d",
+        "sha256": "df49c240045b50826c43a53bb554910913d6d05bc90ba18f097bc56d841fc924",
+        "bytes": 351808
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/native-cut-selected-ac3249683b53/export/sections/coronal-retrobulbar-optic-nerves-left-vitreous-offset.json",
+        "sha256": "4635a63a8e9e7e3efef43a0638d335246526d691038c1965e4033421cf337428",
+        "bytes": 1330
+      },
+      "physicalLumenContours": [
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.0002984090973999,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              0.02217907,
+              -0.00969962
+            ],
+            [
+              0.04182092,
+              0.00969961
+            ]
+          ],
+          "vertices": 96
+        }
+      ],
+      "planeABCD": [
+        0,
+        0,
+        1,
+        0.003
+      ],
+      "exactAnatomicalControl": "coronal-retrobulbar-optic-nerves",
+      "side": "left",
+      "normalAngleToExactDegrees": 0,
+      "wallTriangles": 1762,
+      "lumenTriangles": 3746,
+      "pickIris": {
+        "0": "urn:qualia:anatomy:medical-atlas:sensory:adult-reference:adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2:r3#registered-corneoscleral-neural-and-lacrimal-wall",
+        "1": "urn:qualia:anatomy:medical-atlas:sensory:adult-reference:adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2:r3#registered-corneoscleral-neural-and-lacrimal-wall",
+        "2": "urn:qualia:anatomy:medical-atlas:sensory:adult-reference:adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2:r3#bilateral-vitreous-chamber-lumen"
+      },
+      "cavityScope": "vitreous",
+      "registeredRepairedWallComparison": null
+    },
+    "sagittal-globe-lacrimal-axis-right-sac-axis-transverse": {
+      "pass": true,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/seal-right-lacrimal-local/export/right-lacrimal-local-section-source.10d",
+        "sha256": "89411c7021acd84f31d3b90aa8a52d82997c992afaa4e4fb00f16a0a299debc7",
+        "bytes": 293504
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/native-cut-selected-ac3249683b53/export/sections/sagittal-globe-lacrimal-axis-right-sac-axis-transverse.json",
+        "sha256": "094bacc8d5ac52dc2021da7eb7ea298157de3619df2c8d07a5c32b5236bd7c4b",
+        "bytes": 1403
+      },
+      "physicalLumenContours": [
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.000015596996304763544,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.01988251,
+              0.00616497
+            ],
+            [
+              -0.01471646,
+              0.0100015
+            ]
+          ],
+          "vertices": 208
+        }
+      ],
+      "planeABCD": [
+        0.045936880154887505,
+        -0.9936346903068057,
+        -0.10285866643376984,
+        -0.005922272466072747
+      ],
+      "exactAnatomicalControl": "sagittal-globe-lacrimal-axis",
+      "side": "right",
+      "normalAngleToExactDegrees": 87.36708409369338,
+      "wallTriangles": 1516,
+      "lumenTriangles": 1336,
+      "pickIris": {
+        "0": "urn:qualia:anatomy:medical-atlas:sensory:adult-reference:adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2:r3#registered-corneoscleral-neural-and-lacrimal-wall",
+        "1": "urn:qualia:anatomy:medical-atlas:sensory:adult-reference:adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2:r3#registered-corneoscleral-neural-and-lacrimal-wall",
+        "2": "urn:qualia:anatomy:medical-atlas:sensory:adult-reference:adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2:r3#bilateral-nasolacrimal-duct-conduit-lumen"
+      },
+      "cavityScope": "lacrimal",
+      "registeredRepairedWallComparison": {
+        "repairedWall": {
+          "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/seal-right-lacrimal-repaired/export/right-lacrimal-repaired-section-source.10d",
+          "sha256": "feebe988e413af80ed80c4bb0054cef2535eebf4fd85a0cd4dbd6ce6b6c8482b",
+          "bytes": 350656
+        },
+        "positiveContours": [
+          {
+            "enclosedPositiveContour": true,
+            "areaM2": 0.00015512727779905318,
+            "axes": [
+              0,
+              2
+            ],
+            "boundsM": [
+              [
+                -0.03850426,
+                -0.00846917
+              ],
+              [
+                -0.02480031,
+                0.00557648
+              ]
+            ],
+            "vertices": 64
+          },
+          {
+            "enclosedPositiveContour": true,
+            "areaM2": 0.00001559653596269367,
+            "axes": [
+              0,
+              2
+            ],
+            "boundsM": [
+              [
+                -0.01988252,
+                0.0061651
+              ],
+              [
+                -0.01471644,
+                0.01000174
+              ]
+            ],
+            "vertices": 208
+          }
+        ],
+        "registeredMatchedContour": {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.00001559653596269367,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.01988252,
+              0.0061651
+            ],
+            [
+              -0.01471644,
+              0.01000174
+            ]
+          ],
+          "vertices": 208
+        },
+        "areaRelativeError": 0.000029515661104126796,
+        "boundsResidualM": 2.400000000003094e-7
+      }
+    },
+    "sagittal-globe-lacrimal-axis-left-medial-lacrimal-oblique": {
+      "pass": true,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/seal-left-lacrimal-precision/export/left-lacrimal-precision-section-source.10d",
+        "sha256": "dce206d9e38be522ef5fa62ffd75e505080022dee33abfcca54e6e6e2dbe60c4",
+        "bytes": 551104
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/native-cut-selected-ac3249683b53/export/sections/sagittal-globe-lacrimal-axis-left-medial-lacrimal-oblique.json",
+        "sha256": "4bc4641c0e6e8c9e8eef22d04a25ea33b667dcba342cde5dcd14a56b9808978d",
+        "bytes": 1400
+      },
+      "physicalLumenContours": [
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.000054603143926444905,
+          "axes": [
+            1,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.01462053,
+              0.00575253
+            ],
+            [
+              0.00119606,
+              0.00995999
+            ]
+          ],
+          "vertices": 240
+        }
+      ],
+      "planeABCD": [
+        -0.8335649113101068,
+        0.0500138946786064,
+        0.5501528414646705,
+        0.0101694919179833
+      ],
+      "exactAnatomicalControl": "sagittal-globe-lacrimal-axis",
+      "side": "left",
+      "normalAngleToExactDegrees": 33.5332986640311,
+      "wallTriangles": 1522,
+      "lumenTriangles": 2056,
+      "pickIris": {
+        "0": "urn:qualia:anatomy:medical-atlas:sensory:adult-reference:adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2:r3#registered-corneoscleral-neural-and-lacrimal-wall",
+        "1": "urn:qualia:anatomy:medical-atlas:sensory:adult-reference:adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2:r3#registered-corneoscleral-neural-and-lacrimal-wall",
+        "2": "urn:qualia:anatomy:medical-atlas:sensory:adult-reference:adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2:r3#bilateral-nasolacrimal-duct-conduit-lumen"
+      },
+      "cavityScope": "lacrimal",
+      "registeredRepairedWallComparison": {
+        "repairedWall": {
+          "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/seal-left-lacrimal-repaired/export/left-lacrimal-repaired-section-source.10d",
+          "sha256": "f95c3dcdd2c9213926fc5a5eb91fc0b3bb8a9b5e553b3c5fa48bd985aed55d58",
+          "bytes": 350656
+        },
+        "positiveContours": [
+          {
+            "enclosedPositiveContour": true,
+            "areaM2": 0.000054603143926444905,
+            "axes": [
+              1,
+              2
+            ],
+            "boundsM": [
+              [
+                -0.01462053,
+                0.00575253
+              ],
+              [
+                0.00119606,
+                0.00995999
+              ]
+            ],
+            "vertices": 240
+          }
+        ],
+        "registeredMatchedContour": {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.000054603143926444905,
+          "axes": [
+            1,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.01462053,
+              0.00575253
+            ],
+            [
+              0.00119606,
+              0.00995999
+            ]
+          ],
+          "vertices": 240
+        },
+        "areaRelativeError": 0,
+        "boundsResidualM": 0
+      }
+    }
+  },
+  "cavityIriGate": {
+    "pass": true
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/author.py",
+      "sha256": "156f13f0e21a07eea7c38e3657b1b068af7158bd57e60938a093666a5ce71a92",
+      "bytes": 79021
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/bilateral-cut-audit.json",
+      "sha256": "bee0757ced266f5c0f9f26ba4e2d4961b0732b4e79806b7d7ee35ff8f6485f1a",
+      "bytes": 16293
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/bounded-vergence.json",
+      "sha256": "0dd5e276cd1f617b7e4ddb4b97e386c642a0492ff48c0a8ce8bbd2731d0feaba",
+      "bytes": 7505
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2-cavities.log",
+      "sha256": "23110dd0b3d3457799a98e1970618047a1d27083e751f5e99edeadd9a3c75b10",
+      "bytes": 1650
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2-rig-readback.log",
+      "sha256": "c059b2d49ebc5ef289fdf5a151f74b1785eff8c533a59e81becd0e47d21751db",
+      "bytes": 9250
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2-rights.log",
+      "sha256": "4a7039b0e535dcff5d1268788fb187de6b4d566b9a919b61bdf6370dbfb42945",
+      "bytes": 466
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2.hmc",
+      "sha256": "5a19d95ed2bd8d44173ba7d61be7e84ac52bfd6b188138a22fc3e733f4b4cae3",
+      "bytes": 40130596
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2.q42",
+      "sha256": "625d03b13239b95a3408633962c33caf4561074be3dc6725e32a917e79a7ff01",
+      "bytes": 10277
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/authorship.n3",
+      "sha256": "2016d8b25bf1075fa3fd2777c4d30b45abf9cf92a753d7caa9ddadf1dd0c7ed0",
+      "bytes": 906
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/compile-adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2.log",
+      "sha256": "1d322e1851c9e597680755e1a27a403302c5cac31a0a0f91518faae4f2005283",
+      "bytes": 1187
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/compile-element.log",
+      "sha256": "cb8b12c85da43b728aacda83bc1ad926f4bba2e29b7290cf8ed42f4758d7ab42",
+      "bytes": 923
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/element-cavities.log",
+      "sha256": "b9884b2781e7cbc52de2587104dd6bdd45337ff11e25cf5809eb5d8907714120",
+      "bytes": 1562
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/element-rig-readback.log",
+      "sha256": "27c9bce0649c781c2f9a0a710bf825c413906bf5763253ba07bc73b104ea4c80",
+      "bytes": 9162
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/element-rights.log",
+      "sha256": "7398ae64b404e4c29fa883cb9333d9bb2e1f950845a77d719e8d58d2baba23a0",
+      "bytes": 378
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/element.n3",
+      "sha256": "c0bb03761e9b2070bcefbd3f0c444fb993fc273afee918c2e66b82a496188889",
+      "bytes": 41417
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/element.q42",
+      "sha256": "dfcebfba2378fbf3225a538cc313fbb88f4b5c5274fc86c14c6016a1a45ac9a2",
+      "bytes": 10277
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/element.shacl.ttl",
+      "sha256": "dbcf1799ffc2eebd26619a820711eb7e4e94d05c4279ce344cf2e46e20c6a0ea",
+      "bytes": 508
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/element.shex",
+      "sha256": "8cdf7c04b0183a443011308b85771d3140e38a645546e39962c51816b472d1dd",
+      "bytes": 219
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2.10d",
+      "sha256": "c3ea996bb6030482408b318b07bc58f8fb08b489e22886045e688e4f475c65da",
+      "bytes": 664000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2.q42",
+      "sha256": "625d03b13239b95a3408633962c33caf4561074be3dc6725e32a917e79a7ff01",
+      "bytes": 10277
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2.sdfb",
+      "sha256": "7729afb47425b980189e502f416a9015f5fade679135109f4275187ebe4c8539",
+      "bytes": 210880
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/authoring/left-fluid-domains.vibe",
+      "sha256": "d0d06b9ee46b5efd338cae626dfbb58ab96cf7187a2861e5b3f5fd92372805bc",
+      "bytes": 98919
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/authoring/native-cut-selected-ac3249683b53.vibe",
+      "sha256": "7b1a44f3cd72bd0e603e4531277320876a16875a3ba1844b173aef0e938a992e",
+      "bytes": 2592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/authoring/native-open-context-repaired.vibe",
+      "sha256": "6c8a29812dcc6efc3e050c77b83c6a7664a995ad1359c8198ff652c20b53aa31",
+      "bytes": 1532802
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/authoring/native-pathways-sheath-fit.vibe",
+      "sha256": "533c19f565bf01d3b35db571664e801115f8b7dcf055c90cdbd110135e2fcafc",
+      "bytes": 87218
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/authoring/right-fluid-domains.vibe",
+      "sha256": "84f47cdd55dd7a895eb1b814121041f5b3a6c6cbff40abcd1ccd51f5d20194a5",
+      "bytes": 100701
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/authoring/seal-left-aqueous.vibe",
+      "sha256": "54d3b923d8b0cea7dfeedc05a8f719e8c9723f7c2d90de33070559d7d46405bc",
+      "bytes": 729554
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/authoring/seal-left-lacrimal-precision.vibe",
+      "sha256": "d1ef66bceb78c05717e4bdfc4a80e2b2b917f6f43c22266e04fc587683ebec0a",
+      "bytes": 729704
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/authoring/seal-left-lacrimal-repaired.vibe",
+      "sha256": "d836cf5ead985f9510ac57361dfb31dcfec5f1e043dd93fdb79e826930ed2bf4",
+      "bytes": 729620
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/authoring/seal-left-vitreous.vibe",
+      "sha256": "42ba885371d7df4f4161cd98b99914622bff28054aae0b52cfaf2112fd828f2c",
+      "bytes": 729538
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/authoring/seal-primary-repaired.vibe",
+      "sha256": "5731e2656b62fc74811bb534eb3dfdefa5e6b046c043bcfc6f98eabc34e02297",
+      "bytes": 1531220
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/authoring/seal-right-aqueous.vibe",
+      "sha256": "185d66e6b3e3ec911de9aa96612f2e5e0641c7d3ba0fb6e286cc7f614ce81820",
+      "bytes": 740942
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/authoring/seal-right-lacrimal-local.vibe",
+      "sha256": "5741288215b5e72820b0b8445a6e823953411810a6db5eb0bdd1ce68621ec35c",
+      "bytes": 742083
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/authoring/seal-right-lacrimal-repaired.vibe",
+      "sha256": "18cbe083fb2a76f1a2c08d77cd4dedcf86035b5d0508c436e91100f83f44b487",
+      "bytes": 741008
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/authoring/seal-right-vitreous.vibe",
+      "sha256": "e2bfac0e8fc341a06bfdbe0411dfd7af6a977f2e20a98447baba33a9bad815c0",
+      "bytes": 740926
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/authorship.n3",
+      "sha256": "2016d8b25bf1075fa3fd2777c4d30b45abf9cf92a753d7caa9ddadf1dd0c7ed0",
+      "bytes": 906
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/element.n3",
+      "sha256": "c0bb03761e9b2070bcefbd3f0c444fb993fc273afee918c2e66b82a496188889",
+      "bytes": 41417
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/element.q42",
+      "sha256": "dfcebfba2378fbf3225a538cc313fbb88f4b5c5274fc86c14c6016a1a45ac9a2",
+      "bytes": 10277
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/element.shacl.ttl",
+      "sha256": "dbcf1799ffc2eebd26619a820711eb7e4e94d05c4279ce344cf2e46e20c6a0ea",
+      "bytes": 508
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/element.shex",
+      "sha256": "8cdf7c04b0183a443011308b85771d3140e38a645546e39962c51816b472d1dd",
+      "bytes": 219
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/left-aqueous-fluid-domain.10d",
+      "sha256": "a05b00a2d727977fdfc1d9e1e5e3e91520e45bd27005d24b35e3ae1fb20bf513",
+      "bytes": 168000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/left-aqueous-fluid-domain.sdfb",
+      "sha256": "3310e736371c056af603ad65db7952d49d9d904a91abaa5f3c5e7117534e0d57",
+      "bytes": 142912
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/left-aqueous-section-source.10d",
+      "sha256": "6878596a588c756f8dc334ee0d65d1f6b3e83d6a53129cf135e9acd6ec5bb067",
+      "bytes": 409408
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/left-aqueous.sdfb",
+      "sha256": "b19a777ed0979f61bca54e76da488863c2a6ec91647f042825e2f3be031f57bc",
+      "bytes": 200512
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/left-lacrimal-precision-section-source.10d",
+      "sha256": "dce206d9e38be522ef5fa62ffd75e505080022dee33abfcca54e6e6e2dbe60c4",
+      "bytes": 551104
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/left-lacrimal-precision.sdfb",
+      "sha256": "704a6f13a495b1f33983fb4ea3b188ef3f3a32d287f3f1955a88d461a334df1c",
+      "bytes": 342208
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/left-lacrimal-repaired-section-source.10d",
+      "sha256": "f95c3dcdd2c9213926fc5a5eb91fc0b3bb8a9b5e553b3c5fa48bd985aed55d58",
+      "bytes": 350656
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/left-lacrimal-repaired.sdfb",
+      "sha256": "0921d092c85099e17f7e39d12d05fa9b225a86288f3fc1c01fbebf75c765a8d1",
+      "bytes": 141760
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/left-vitreous-fluid-domain.10d",
+      "sha256": "cc366d9a7738f878f397bbf402be1e52f15ff4818c70e3c953d09216b881d122",
+      "bytes": 218240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/left-vitreous-fluid-domain.sdfb",
+      "sha256": "19a9430d8cb7196e5693398a6099d15281390e13758774746413e1ec1187dce9",
+      "bytes": 202816
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/left-vitreous-section-source.10d",
+      "sha256": "df49c240045b50826c43a53bb554910913d6d05bc90ba18f097bc56d841fc924",
+      "bytes": 351808
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/left-vitreous.sdfb",
+      "sha256": "875cb9edd53e0a3cd1d0107dcd292a4eda6efd17f83ce5c3abf2f27cdd653dfc",
+      "bytes": 142912
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/manifest.q42.yaml",
+      "sha256": "1ea38603e0ce31195be3233c412be309afe8a5a26e97a1f23ef7571b9edf9191",
+      "bytes": 628
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/ontology-verification.json",
+      "sha256": "95c5e47b5ea8569d89c2a6df915a44fb7ba7b5e366d11910168d5bc3b4fe0abd",
+      "bytes": 5678
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/right-aqueous-fluid-domain.10d",
+      "sha256": "77262ce1d5d4cd06b49ecef43e1fc7fd18727985aaf6dd62ca6bec72a787ffda",
+      "bytes": 168000
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/right-aqueous-fluid-domain.sdfb",
+      "sha256": "26bb16cdf40ee3e0385586351d5ba8366794f083bb741fa6535da55e8a531481",
+      "bytes": 142912
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/right-aqueous-section-source.10d",
+      "sha256": "1c6bec40f5abde734b023f85468f08ca7d9d8c77277c3054e6398e1c68480cc5",
+      "bytes": 409408
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/right-aqueous.sdfb",
+      "sha256": "075face1ad0151adcfda530e6919a710c5a730a276ac6ba78483aac59b91a8db",
+      "bytes": 200512
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/right-lacrimal-local-section-source.10d",
+      "sha256": "89411c7021acd84f31d3b90aa8a52d82997c992afaa4e4fb00f16a0a299debc7",
+      "bytes": 293504
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/right-lacrimal-local.sdfb",
+      "sha256": "2e1eaedf9a00045cc0c57221adf51ee5bfd5d87dd13e2f5a0653ff3883cb8aa4",
+      "bytes": 188992
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/right-lacrimal-repaired-section-source.10d",
+      "sha256": "feebe988e413af80ed80c4bb0054cef2535eebf4fd85a0cd4dbd6ce6b6c8482b",
+      "bytes": 350656
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/right-lacrimal-repaired.sdfb",
+      "sha256": "6a32496e06919dac6cfdba4468a2f7949d95247717622582629b1431cf667193",
+      "bytes": 141760
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/right-vitreous-fluid-domain.10d",
+      "sha256": "ded42ff812ecc605ce2f646089de7f7e52db9f990138f25b2ac8051b98b0546e",
+      "bytes": 218240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/right-vitreous-fluid-domain.sdfb",
+      "sha256": "1a98fbde97d1bc1914bfb8fae2b2d41e93a05c074c3303c5e9ad348f71007828",
+      "bytes": 202816
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/right-vitreous-section-source.10d",
+      "sha256": "1ffbbc3ce7674232455f54156df9a71243670e24f2f92c373444a4e17a880e01",
+      "bytes": 351808
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/right-vitreous.sdfb",
+      "sha256": "4b654c2cd9f5c4ce0cf7525bd3044bf89c4d475d8b61781d67799f8b4e26ec3b",
+      "bytes": 142912
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/sections/axial-bilateral-globes-optic-chiasm-left-aqueous-oblique.json",
+      "sha256": "08650bf08b5b5962eb0ec26cdc87152e538faf57f0eae22dbbf06729cbd29b07",
+      "bytes": 1412
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/sections/axial-bilateral-globes-optic-chiasm-right-aqueous-oblique.json",
+      "sha256": "b686087aa23bb5ae6e501f53924ecc389726e8662507021a40cbccef252a0416",
+      "bytes": 1413
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/sections/coronal-retrobulbar-optic-nerves-left-vitreous-offset.json",
+      "sha256": "4635a63a8e9e7e3efef43a0638d335246526d691038c1965e4033421cf337428",
+      "bytes": 1330
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/sections/coronal-retrobulbar-optic-nerves-right-vitreous-offset.json",
+      "sha256": "1308834f5b5ae8e052a50a025242852e09ea8446b8f4dccb96268473fb04ed7c",
+      "bytes": 1329
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/sections/sagittal-globe-lacrimal-axis-left-medial-lacrimal-oblique.json",
+      "sha256": "4bc4641c0e6e8c9e8eef22d04a25ea33b667dcba342cde5dcd14a56b9808978d",
+      "bytes": 1400
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/sections/sagittal-globe-lacrimal-axis-right-sac-axis-transverse.json",
+      "sha256": "094bacc8d5ac52dc2021da7eb7ea298157de3619df2c8d07a5c32b5236bd7c4b",
+      "bytes": 1403
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/species.md",
+      "sha256": "e90b9b5c34cafcac788e5b03abdec8c4cf99fdbf3958316409ac8bac80bf592c",
+      "bytes": 1925
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/open-sections/axial-bilateral-globes-optic-chiasm.10d",
+      "sha256": "9fb84cbaa8d3ac0a813b4ecc222ad9233855806831514942fd1fbea6480a0aa2",
+      "bytes": 307008
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/open-sections/axial-bilateral-globes-optic-chiasm/front-view-assumed.png",
+      "sha256": "999336912e0396cf04dc0af1dd8f268f3e7b5e72b3cbd9d0a02b52bb2800b0c7",
+      "bytes": 165438
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/open-sections/axial-bilateral-globes-optic-chiasm/side-view-assumed.png",
+      "sha256": "e180b80126f4bdca8155d04a14319b8e7038b3e636e687301aaa8760c4706c65",
+      "bytes": 155286
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/open-sections/axial-bilateral-globes-optic-chiasm/three-quarter-view-assumed.png",
+      "sha256": "5c1db94f77e570aa48ed49a4a563cfd82a148386e072817a9d00f0a77dd28767",
+      "bytes": 227240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/open-sections/coronal-retrobulbar-optic-nerves-left-vitreous-offset.10d",
+      "sha256": "6ecdc049c8c725da0936994df029da8464bd55101d1ed49060fd2ccd4f083482",
+      "bytes": 123776
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/open-sections/coronal-retrobulbar-optic-nerves-right-vitreous-offset.10d",
+      "sha256": "4d28147d7f6d8dbf4879cabccc283f191ad14a6bee9cec9124f18075827d274a",
+      "bytes": 123776
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/open-sections/coronal-retrobulbar-optic-nerves.10d",
+      "sha256": "9af149f6891eeaf36db0776dea5609f8653500ddd985221234c6d09f19cfb05b",
+      "bytes": 55168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/open-sections/coronal-retrobulbar-optic-nerves/front-view-assumed.png",
+      "sha256": "ec6832e33afb052d58b3a8056f204857d182a3ff31c4442ff4c5f9caa5f6ea95",
+      "bytes": 177531
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/open-sections/coronal-retrobulbar-optic-nerves/side-view-assumed.png",
+      "sha256": "332d7170cf9051bc3bb14505bdd4225965bc35a77d4d5744d11dbd1c92815d56",
+      "bytes": 176146
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/open-sections/coronal-retrobulbar-optic-nerves/three-quarter-view-assumed.png",
+      "sha256": "1d77bbd118991692516659bb8d92c12fa7e5e0e10a11bcd3b0911815d26a9d72",
+      "bytes": 189498
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/open-sections/sagittal-globe-lacrimal-axis-left-medial-lacrimal-oblique.10d",
+      "sha256": "1a77363ad25904407d4468f3a2283a72a5aff8088ac88500c4016a92f703a903",
+      "bytes": 214400
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/open-sections/sagittal-globe-lacrimal-axis-right-medial-lacrimal-oblique.10d",
+      "sha256": "942c51d7b0abc7f4c4b456b551bbcc0bbac754ec147ce46fcc33286c47d5f515",
+      "bytes": 214592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/open-sections/sagittal-globe-lacrimal-axis.10d",
+      "sha256": "70f8440084ebe39735136cf3e73575024411addf7362156321bde22270b698c9",
+      "bytes": 143232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/open-sections/sagittal-globe-lacrimal-axis/front-view-assumed.png",
+      "sha256": "80354cc5e8082a08df5b167bb339be5fb0b952088cabff5d95ae01276f304abe",
+      "bytes": 171690
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/open-sections/sagittal-globe-lacrimal-axis/side-view-assumed.png",
+      "sha256": "0d8242da7568b0337a7772479a03af3a369c06aee95da0e4daa7bea6f3d0a9bc",
+      "bytes": 175005
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/open-sections/sagittal-globe-lacrimal-axis/three-quarter-view-assumed.png",
+      "sha256": "d36f1ce442bbffe688dbc069207aa65d094358cb51ce0b3f5800a6418a1327b9",
+      "bytes": 195582
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/optic-fiber/front-view-assumed.png",
+      "sha256": "79433410513b534363fab5efd809f8b8035f8ccca23230aa47ffb76bcfa013a6",
+      "bytes": 139594
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/optic-fiber/left-nasal-physical-bundle.10d",
+      "sha256": "db2ef4244307e4c811a6e3e612ac68941e4769e0d59fe6dede82e33ad59d1b56",
+      "bytes": 12800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/optic-fiber/left-temporal-physical-bundle.10d",
+      "sha256": "6d9bf0a7e37d8d39f4860ed361826ce1d4c76abbfb8d4d2b7c87ab1e0bc5b870",
+      "bytes": 12416
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/optic-fiber/registered-physical-nasal-and-temporal-bundle-dissection.10d",
+      "sha256": "967bf04f466fcf8858dd2bda038f66210925c1ee0460d7a4acb6fd024141d34c",
+      "bytes": 41280
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/optic-fiber/right-nasal-physical-bundle.10d",
+      "sha256": "e526f3d4305fb7ea412954588237b9bec2b05cd3fe903629b47e39197b7067c1",
+      "bytes": 12800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/optic-fiber/right-temporal-physical-bundle.10d",
+      "sha256": "4870829634ceac3be77e4dc68e2ad008ceaea2ee1b2247149f1716d666733a64",
+      "bytes": 12416
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/optic-fiber/side-view-assumed.png",
+      "sha256": "be08582e19c40376faff5d46b890b48a20699bb6c2794c8cc9921651d3ab2667",
+      "bytes": 137741
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/supplementary/optic-fiber/three-quarter-view-assumed.png",
+      "sha256": "3515e70f3d1e1a57a060703b6e00efc504398b614ea2bd4203f919801320b265",
+      "bytes": 153131
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/verification/author.py",
+      "sha256": "156f13f0e21a07eea7c38e3657b1b068af7158bd57e60938a093666a5ce71a92",
+      "bytes": 79021
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/verification/bilateral-cut-audit.json",
+      "sha256": "bee0757ced266f5c0f9f26ba4e2d4961b0732b4e79806b7d7ee35ff8f6485f1a",
+      "bytes": 16293
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/verification/bounded-vergence.json",
+      "sha256": "0dd5e276cd1f617b7e4ddb4b97e386c642a0492ff48c0a8ce8bbd2731d0feaba",
+      "bytes": 7505
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/verification/crossings.py",
+      "sha256": "b5615362f722757af4eeccb1e05569e8a014111cdfc30879efc71794f20f5198",
+      "bytes": 2421
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/verification/exact-anatomical-controls.json",
+      "sha256": "4ecd6ae42e201b7da0cd98d6ed4a926544cca4f37778d17b8a5043375203399a",
+      "bytes": 9434
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/verification/independent-right-sac-axis-transverse-native-replay.json",
+      "sha256": "802dba57965249d6a92c9f7aeaa46453e4ec240152dac3099861c77ed2f5ea61",
+      "bytes": 1106
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/verification/native-chart-provenance.json",
+      "sha256": "b6e9cf4b373d429cc455d4fbacc0c3729d167296cb522fabd6e8cd74982daaf1",
+      "bytes": 1253
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/verification/native-field-connectivity.json",
+      "sha256": "066af96c5905f171a784655c818d0a35bb0aba5fd72c6442221d27215707e8c0",
+      "bytes": 37619
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/verification/physical-chart-registration.json",
+      "sha256": "6f6c61b4d46a88d0e6ccae781fb4d427aa2677a64014c65b36caa2188baab2cd",
+      "bytes": 36936
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/verification/right_duct_scan.py",
+      "sha256": "e722344c58e9e3b2422731987704b541af9c8833c9a89e1cb7da398e2704aaab",
+      "bytes": 4567
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/verification/section-plan-bilateral-transverse.json",
+      "sha256": "ac3249683b53afa1180c9b605325f5ba6e784839f61b69dec4d200910af6657a",
+      "bytes": 835
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/export/verification/source_chart.py",
+      "sha256": "02a5b309bfc4ba5eb03279019d9a90ed83498979b403a7ade9f38a6c5d65c04f",
+      "bytes": 12692
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/fma12513-reference.log",
+      "sha256": "5d2e4431c91f343f53c3dae97bc03441414daf8ac83b36c5cd5e48558fe4a323",
+      "bytes": 220
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/fma20289-reference.log",
+      "sha256": "26a383dd8c138aa277ebe1b7995882bbed3a5cbd5b1b180ebecc20605445cc44",
+      "bytes": 230
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/fma50863-reference.log",
+      "sha256": "b2cf14aa7f14e1399ede72c656b2d18c7f51592b703df0ab59cab319ea006ecb",
+      "bytes": 228
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/manifest.q42.yaml",
+      "sha256": "1ea38603e0ce31195be3233c412be309afe8a5a26e97a1f23ef7571b9edf9191",
+      "bytes": 628
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/member-verification.json",
+      "sha256": "2e5ceb500a125779771ac8b956e1150ba854343f75745b4bb9f30ac5be88533a",
+      "bytes": 12047
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/native-model-validation.json",
+      "sha256": "6fa566736027ad6e8710509a52f8721f38c5f74014042c276f1c0515818e81b2",
+      "bytes": 6795
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/native-model.log",
+      "sha256": "e3e3363c938ae5a0e6387202ca6b47929970dde3c37b71aecad91a7d3a53b401",
+      "bytes": 31510
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/native-rig-q42-parity.json",
+      "sha256": "bea447cb51b1ec006bb26f29a8a62e796859a12d855d9fba70709b62e053c022",
+      "bytes": 4008
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/ontology-verification.json",
+      "sha256": "95c5e47b5ea8569d89c2a6df915a44fb7ba7b5e366d11910168d5bc3b4fe0abd",
+      "bytes": 5678
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/preview.log",
+      "sha256": "7d6f1297f0c6d5e21968278170ec02960e9ad66b27966083332ed916fd686357",
+      "bytes": 148
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/preview/front-view-assumed.png",
+      "sha256": "0d4ce2b10e12a6a278378261090491cdcb41a143204f5122ae5fd392d969ca5a",
+      "bytes": 269262
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/preview/index.html",
+      "sha256": "eac77d1eb4d56a6cf81503734060dc11bc15bd845d22f8e310d74701b9340e8c",
+      "bytes": 1074262
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/preview/review-receipt.json",
+      "sha256": "3b5a9bc1fd08f8c336d8d1f5a1a6adf34a96b0f9f9b7fababbf0f87c0419ba18",
+      "bytes": 3968
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/preview/side-view-assumed.png",
+      "sha256": "c6b9590ee0dbb0c94709876b4c2d1b7c663aed493a750ef67dee2b25f184d313",
+      "bytes": 220598
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/preview/three-quarter-view-assumed.png",
+      "sha256": "1fe6afa115d6aa02cb69b1b6ca3fe86ad9121af7b3cfb328d6788f63a1d956ae",
+      "bytes": 298503
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/produce.log",
+      "sha256": "bba5d545170db5d5efa46dd031afbc20be5f6a4f5aa7f00c67ce31c97ba6d574",
+      "bytes": 461
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/reopen.log",
+      "sha256": "881aa992cc32ddc4a9fa80b58cd3513a96bf00462d09d1cc3368d0591f78fb57",
+      "bytes": 475
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/source.vibe",
+      "sha256": "e5ee6a473f30f718a10d1c569d7bbadf82390608cca024fbe1c9a98616a44563",
+      "bytes": 8499
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/species.md",
+      "sha256": "e90b9b5c34cafcac788e5b03abdec8c4cf99fdbf3958316409ac8bac80bf592c",
+      "bytes": 1925
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/strict/adult-bilateral-ocular-globes-optic-nerves-optic-chiasm-optic-tracts-and-lacrimal-drainage-skl2.hmc",
+      "sha256": "5a19d95ed2bd8d44173ba7d61be7e84ac52bfd6b188138a22fc3e733f4b4cae3",
+      "bytes": 40130596
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/UBERON_0002392-reference.log",
+      "sha256": "914dc3092e097f4c7a4d05aeb8ab6f0843a1171cbc6668239e6ec6c1bee9f31a",
+      "bytes": 240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/canonical-right-transverse/verify.log",
+      "sha256": "95d54063c0646b840a4cdb3b020135a59f5979b65d29420306682a23e609e9c2",
+      "bytes": 6145
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/crossings.py",
+      "sha256": "b5615362f722757af4eeccb1e05569e8a014111cdfc30879efc71794f20f5198",
+      "bytes": 2421
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/exact-anatomical-controls.json",
+      "sha256": "4ecd6ae42e201b7da0cd98d6ed4a926544cca4f37778d17b8a5043375203399a",
+      "bytes": 9434
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/native-chart-provenance.json",
+      "sha256": "b6e9cf4b373d429cc455d4fbacc0c3729d167296cb522fabd6e8cd74982daaf1",
+      "bytes": 1253
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/native-field-connectivity.json",
+      "sha256": "066af96c5905f171a784655c818d0a35bb0aba5fd72c6442221d27215707e8c0",
+      "bytes": 37619
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/physical-chart-registration.json",
+      "sha256": "6f6c61b4d46a88d0e6ccae781fb4d427aa2677a64014c65b36caa2188baab2cd",
+      "bytes": 36936
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/right_local_roi_audit.py",
+      "sha256": "bde3906f01ff0de637ffc7674488d9722106079d502f5433d32021d3adcf1ebf",
+      "bytes": 2571
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/right-duct-geometry-sweep/right-lacrimal-local-sac.json",
+      "sha256": "802dba57965249d6a92c9f7aeaa46453e4ec240152dac3099861c77ed2f5ea61",
+      "bytes": 1106
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/right-lacrimal-sample-boundary-diagnostic.json",
+      "sha256": "e0b1da9073335f1d5fd15f63a9f36521e30c1e6561583a89afcfd3e4adcfb37b",
+      "bytes": 2254
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/section-plan-bilateral-transverse.json",
+      "sha256": "ac3249683b53afa1180c9b605325f5ba6e784839f61b69dec4d200910af6657a",
+      "bytes": 835
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/selection.json",
+      "sha256": "72321813c184a26adf1e0e3f346e9ea997fa99c97c239f5cc75820e6d61a915a",
+      "bytes": 8006
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/sense-bilateral-visual-chiasm-r3/source_chart.py",
+      "sha256": "02a5b309bfc4ba5eb03279019d9a90ed83498979b403a7ade9f38a6c5d65c04f",
+      "bytes": 12692
+    }
+  ]
+}

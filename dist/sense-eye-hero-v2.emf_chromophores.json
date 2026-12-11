@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "human_eye_globe",
+  "tissue_profile": "sensory",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.6514,
+      0.5732,
+      0.5385
+    ],
+    "p10_srgb": [
+      0.3882,
+      0.2863,
+      0.251
+    ],
+    "p90_srgb": [
+      0.8863,
+      0.851,
+      0.8157
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.1578,
+    "deoxyhemoglobin_fraction": 0.03,
+    "bilirubin_biliverdin_fraction": 0.0,
+    "hydroxyapatite_mineral_fraction": 0.0716,
+    "melanin_lipofuscin_fraction": 0.122,
+    "water_collagen_scattering_fraction": 0.4128
+  },
+  "optical_ior": 1.385,
+  "subsurface_mean_free_path_mm": 2.4
+}
